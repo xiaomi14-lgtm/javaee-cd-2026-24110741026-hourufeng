@@ -1,0 +1,51 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<c:set var="ctx" value="${pageContext.request.contextPath}"/>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>${empty pageTitle ? '医疗健康门诊预约服务系统' : pageTitle}</title>
+    <link rel="stylesheet" href="${ctx}/css/style.css">
+</head>
+<body>
+<header class="topbar">
+    <div class="topbar-inner">
+        <a class="brand" href="${ctx}/departments">医疗健康门诊预约服务系统</a>
+        <nav class="nav">
+            <c:if test="${not empty sessionScope.loginUser}">
+                <c:if test="${sessionScope.loginUser.admin}">
+                    <a href="${ctx}/admin/departments">科室管理</a>
+                    <a href="${ctx}/admin/doctors">医生管理</a>
+                    <a href="${ctx}/admin/appointments">全部预约</a>
+                </c:if>
+                <c:if test="${not sessionScope.loginUser.admin}">
+                    <a href="${ctx}/departments">科室列表</a>
+                    <a href="${ctx}/appointment/new">我要预约</a>
+                    <a href="${ctx}/appointment/list">我的预约</a>
+                </c:if>
+                <span class="user-info">
+                    ${sessionScope.loginUser.realName}
+                    <c:choose>
+                        <c:when test="${sessionScope.loginUser.admin}">（管理员）</c:when>
+                        <c:otherwise>（患者）</c:otherwise>
+                    </c:choose>
+                </span>
+                <a class="btn-link" href="${ctx}/logout">退出</a>
+            </c:if>
+            <c:if test="${empty sessionScope.loginUser}">
+                <a href="${ctx}/login.jsp">登录</a>
+                <a href="${ctx}/register.jsp">注册</a>
+            </c:if>
+        </nav>
+    </div>
+</header>
+<main class="container">
+    <c:if test="${not empty sessionScope.flashMessage}">
+        <div class="alert alert-success">${sessionScope.flashMessage}</div>
+        <c:remove var="flashMessage" scope="session"/>
+    </c:if>
+    <c:if test="${not empty errorMessage}">
+        <div class="alert alert-error">${errorMessage}</div>
+    </c:if>

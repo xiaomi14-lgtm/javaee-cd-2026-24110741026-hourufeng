@@ -1,0 +1,389 @@
+/* 医疗健康门诊预约服务系统 样式 */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #24303f;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 顶部导航 */
+.topbar {
+    background: #1a73e8;
+    color: #fff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .12);
+}
+
+.topbar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.brand:hover {
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav a {
+    color: #e8f0fe;
+}
+
+.nav a:hover {
+    color: #fff;
+}
+
+.user-info {
+    color: #cfe0ff;
+    font-size: 13px;
+}
+
+/* 主体容器 */
+.container {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px 40px;
+}
+
+.page-title {
+    margin: 0 0 16px;
+    font-size: 20px;
+    color: #1a2b45;
+}
+
+.page-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.page-head .page-title {
+    margin: 0;
+}
+
+/* 提示信息 */
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #e6f4ea;
+    color: #1e7e34;
+    border: 1px solid #b7dfc2;
+}
+
+.alert-error {
+    background: #fdecea;
+    color: #b3261e;
+    border: 1px solid #f5c2c0;
+}
+
+.empty-tip {
+    color: #7a869a;
+    padding: 24px 0;
+}
+
+.muted {
+    color: #7a869a;
+}
+
+.hint {
+    color: #7a869a;
+    font-size: 12px;
+    margin: 6px 0 0;
+}
+
+.required {
+    color: #d93025;
+}
+
+/* 卡片网格 */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 1px 4px rgba(16, 24, 40, .08);
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    color: #1a2b45;
+}
+
+.card .meta {
+    color: #5b6b82;
+    font-size: 13px;
+    margin: 4px 0 12px;
+}
+
+.card-actions {
+    margin-top: auto;
+    display: flex;
+    gap: 8px;
+}
+
+/* 表格 */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(16, 24, 40, .08);
+}
+
+.table th,
+.table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eef1f6;
+    vertical-align: middle;
+}
+
+.table th {
+    background: #f7f9fc;
+    color: #4a5a70;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}
+
+.table .actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* 按钮 */
+.btn {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid #d0d7e2;
+    background: #fff;
+    color: #24303f;
+    font-size: 13px;
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.btn:hover {
+    background: #f2f5fa;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #1a73e8;
+    border-color: #1a73e8;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: #1666cf;
+}
+
+.btn-danger {
+    background: #fff;
+    border-color: #f0b4b0;
+    color: #b3261e;
+}
+
+.btn-danger:hover {
+    background: #fdecea;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 9px 14px;
+    font-size: 15px;
+}
+
+.btn-link {
+    color: #e8f0fe;
+}
+
+.inline-form {
+    display: inline;
+    margin: 0;
+}
+
+/* 表单 */
+.form-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    max-width: 560px;
+    box-shadow: 0 1px 4px rgba(16, 24, 40, .08);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #3c4a5e;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, .15);
+}
+
+.form-group .radio {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-right: 18px;
+    font-weight: normal;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+/* 状态徽标 */
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.badge-BOOKED {
+    background: #e6f4ea;
+    color: #1e7e34;
+}
+
+.badge-CANCELLED {
+    background: #f1f3f5;
+    color: #6b7785;
+}
+
+.badge-FINISHED {
+    background: #e8f0fe;
+    color: #1a73e8;
+}
+
+/* 登录/注册页 */
+.auth-page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e8f0fe 0%, #f4f7fb 100%);
+}
+
+.auth-card {
+    width: 380px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 32px 28px;
+    box-shadow: 0 6px 24px rgba(16, 24, 40, .12);
+}
+
+.auth-card h1 {
+    margin: 0 0 20px;
+    font-size: 22px;
+    text-align: center;
+    color: #1a2b45;
+}
+
+.auth-tip {
+    text-align: center;
+    margin: 14px 0 0;
+    font-size: 13px;
+}
+
+/* 错误页 */
+.error-box {
+    background: #fff;
+    border-radius: 8px;
+    padding: 32px;
+    max-width: 560px;
+    box-shadow: 0 1px 4px rgba(16, 24, 40, .08);
+}
+
+.error-box h2 {
+    margin: 0 0 12px;
+    color: #b3261e;
+}
+
+.error-text {
+    color: #3c4a5e;
+    margin-bottom: 20px;
+}
+
+/* 页脚 */
+.footer {
+    text-align: center;
+    color: #8a97a8;
+    font-size: 12px;
+    padding: 20px 0 30px;
+}

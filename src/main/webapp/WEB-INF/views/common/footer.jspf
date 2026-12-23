@@ -1,0 +1,7 @@
+</main>
+<footer class="footer">
+    <p>医疗健康门诊预约服务系统 &copy; 2026</p>
+</footer>
+<script src="${ctx}/js/app.js"></script>
+</body>
+</html>
